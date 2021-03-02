@@ -1,1 +1,3 @@
-Welcome to the bouncing-penguin wiki!
+# Welcome to the bouncing-penguin wiki!
+
+***
